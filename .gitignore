@@ -10,3 +10,10 @@ attendance.db
 venv/
 
 runs/
+models/*.pt
+runs/
+attendance.db
+*.db
+temp.*
+__pycache__/
+*.pyc
