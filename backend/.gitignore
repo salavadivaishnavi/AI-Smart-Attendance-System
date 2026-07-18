@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# Database
+attendance.db
+*.db
+
+# YOLO model files
+models/*.pt
+
+# YOLO generated outputs
+runs/
+
+# Temporary files
+temp.jpg
+temp.*
+
+# VS Code settings
+.vscode/
+
+# Virtual environment
+venv/

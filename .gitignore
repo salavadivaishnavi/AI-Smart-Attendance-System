@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+.env
+
+attendance.db
+
+.vscode/
+
+venv/
+
+runs/
